@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env
+.env
+.env.*
+
+# Python (extra)
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+build/
+
+# Node / frontend (extra)
+*.tsbuildinfo
+coverage/
+.vite/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# Credentials / keys
+*.pem
+*.key
+credentials*.json
+secrets*
+
+# Local tooling
+.claude/
+
+# Assessment brief (not redistributed publicly)
+problem_statement.md
